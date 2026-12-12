@@ -24,6 +24,17 @@ services:
       - influxdb2:/var/lib/influxdb2
     networks:
       - iot-net
+  grafana:
+    image: grafana/grafana:13.3
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_USER}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWD}
+    ports: 
+      - "3000:3000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+    networks:
+      - iot-net
 
 networks:
   iot-net:
@@ -32,3 +43,4 @@ networks:
 volumes:
   mosquitto_data:
   influxdb2:
+  grafana_data:
