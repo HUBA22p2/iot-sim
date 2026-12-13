@@ -1,5 +1,5 @@
 {
- "updated": "13.12 10:44",
+ "updated": "13.12 11:57",
  "week": "2026-W50",
  "people": [
   {
@@ -100,7 +100,7 @@
    "task": {
     "title": "Фаервол iptables и hardening SSH",
     "text": "Подними в Vagrant-ВМ сервер с nginx и SSH. Настрой SSH так, чтобы он принимал только вход по ключу и без root-логина. Затем выстрой iptables с политикой по умолчанию DROP на INPUT: разреши loopback, established-соединения, ICMP echo, SSH и HTTP. Все остальные пакеты логируй через LOG-правило с префиксом и сохрани правила, чтобы они пережили перезагрузку.",
-    "deadline": "пн 14.12",
+    "deadline": "вт 15.12",
     "overdue": false
    },
    "debts": [
@@ -146,7 +146,7 @@
     "title": "Базовый docker-compose с Mosquitto, InfluxDB и Grafana",
     "who": "лёха",
     "state": "open",
-    "deadline": "пн 07.12",
+    "deadline": "пн 14.12",
     "waits": "",
     "overdue": true
    },
