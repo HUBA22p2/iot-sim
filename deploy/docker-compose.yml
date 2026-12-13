@@ -2,8 +2,9 @@ services:
   mosquitto:
     image: eclipse-mosquitto:2.0.23
     ports:
-      - "1883:1883"
-      - "9001:9001"
+      - "127.0.0.1:1883:1883"
+      - "127.0.0.1:9001:9001"
+    restart: unless-stopped
     volumes:
       - ./mosquitto/config:/mosquitto/config:ro
       - mosquitto_data:/mosquitto/data
@@ -19,18 +20,22 @@ services:
       DOCKER_INFLUXDB_INIT_BUCKET: ${INFLUXDB_INIT_BUCK}
       DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: ${INFLUXDB_INIT_TOKEN}
     ports:
-      - "8086:8086"
+      - "127.0.0.1:8086:8086"
+    restart: unless-stopped
     volumes:
-      - influxdb2:/var/lib/influxdb2
+      - influxdb_data:/var/lib/influxdb2
+      - influxdb_config:/etc/influxdb2
     networks:
       - iot-net
   grafana:
     image: grafana/grafana:13.3.3
+    depends_on: [influxdb]
     environment:
       GF_SECURITY_ADMIN_USER: ${GRAFANA_USER}
       GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWD}
-    ports: 
-      - "3000:3000"
+    ports:
+      - "127.0.0.1:3000:3000"
+    restart: unless-stopped
     volumes:
       - grafana_data:/var/lib/grafana
     networks:
@@ -42,5 +47,6 @@ networks:
 
 volumes:
   mosquitto_data:
-  influxdb2:
+  influxdb_data:
+  influxdb_config:
   grafana_data:
