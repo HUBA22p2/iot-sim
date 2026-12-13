@@ -1,5 +1,5 @@
 {
- "updated": "13.12 14:43",
+ "updated": "13.12 16:43",
  "week": "2026-W50",
  "people": [
   {
@@ -110,10 +110,11 @@
     "overdue": false
    },
    "debts": [],
-   "streak": 6,
+   "streak": 7,
    "ach": [
     "Первая таска",
-    "Серия 3 дня"
+    "Серия 3 дня",
+    "Серия 7 дней"
    ],
    "goal": "Бэкенд на Python: Django REST, FastAPI, Docker",
    "roadmap": 0,
