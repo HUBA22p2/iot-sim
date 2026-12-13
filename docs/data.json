@@ -1,58 +1,14 @@
 {
- "updated": "13.12 19:11",
- "week": "2026-W50",
+ "updated": "14.12 00:00",
+ "week": "2026-W51",
  "people": [
-  {
-   "name": "Кирилл",
-   "role": "сисадмин",
-   "level": 2,
-   "uid": "937934590",
-   "kudos": 0,
-   "points_week": 3.0,
-   "points": 3.0,
-   "done": 1,
-   "task": {
-    "title": "Настройка DNS‑forwarder в Docker",
-    "text": "Разверни контейнер с Bind9, сконфигурируй его как DNS‑forwarder к публичным DNS‑серверам. Настрой локальный клиент (Linux) использовать этот сервер. Проверь резолвинг внутренних и внешних доменов.",
-    "deadline": "пт 18.12",
-    "overdue": false
-   },
-   "debts": [
-    "проставляется пивом всем троим"
-   ],
-   "streak": 4,
-   "ach": [
-    "Первая таска",
-    "Серия 3 дня"
-   ],
-   "goal": "Strong System Administrator",
-   "roadmap": 0,
-   "stage": "Linux core",
-   "weak": "SQL: NOT IN и NULL; SQL; Python",
-   "hist": [
-    {
-     "d": "10.12",
-     "title": "Настройка DHCP‑relay на MikroTik",
-     "pts": 2,
-     "late": true
-    }
-   ],
-   "months": [
-    {
-     "m": "2026-12",
-     "p": 3.0
-    }
-   ],
-   "hours": null,
-   "leave": true
-  },
   {
    "name": "лёха",
    "role": "девопс",
    "level": 2,
    "uid": "810938106",
    "kudos": 0,
-   "points_week": 1.5,
+   "points_week": 0,
    "points": 1.5,
    "done": 1,
    "task": {
@@ -91,6 +47,50 @@
      "p": 1.5
     }
    ],
+   "hours": 2,
+   "leave": true
+  },
+  {
+   "name": "Кирилл",
+   "role": "сисадмин",
+   "level": 2,
+   "uid": "937934590",
+   "kudos": 0,
+   "points_week": 0,
+   "points": 3.0,
+   "done": 1,
+   "task": {
+    "title": "Настройка DNS‑forwarder в Docker",
+    "text": "Разверни контейнер с Bind9, сконфигурируй его как DNS‑forwarder к публичным DNS‑серверам. Настрой локальный клиент (Linux) использовать этот сервер. Проверь резолвинг внутренних и внешних доменов.",
+    "deadline": "пт 18.12",
+    "overdue": false
+   },
+   "debts": [
+    "проставляется пивом всем троим"
+   ],
+   "streak": 0,
+   "ach": [
+    "Первая таска",
+    "Серия 3 дня"
+   ],
+   "goal": "Strong System Administrator",
+   "roadmap": 0,
+   "stage": "Linux core",
+   "weak": "SQL: NOT IN и NULL; SQL; Python",
+   "hist": [
+    {
+     "d": "10.12",
+     "title": "Настройка DHCP‑relay на MikroTik",
+     "pts": 2,
+     "late": true
+    }
+   ],
+   "months": [
+    {
+     "m": "2026-12",
+     "p": 3.0
+    }
+   ],
    "hours": null,
    "leave": true
   },
@@ -100,7 +100,7 @@
    "level": 2,
    "uid": "506645154",
    "kudos": 0,
-   "points_week": 1.0,
+   "points_week": 0,
    "points": 1.0,
    "done": 1,
    "task": {
@@ -134,7 +134,7 @@
      "p": 1.0
     }
    ],
-   "hours": null,
+   "hours": 5,
    "leave": false
   }
  ],
@@ -267,6 +267,10 @@
    {
     "d": "2026-12-13",
     "open": 10
+   },
+   {
+    "d": "2026-12-14",
+    "open": 10
    }
   ],
   "total": 10
@@ -288,6 +292,6 @@
    }
   ],
   "prize": "последний проставляется чемпиону",
-  "days_left": 18
+  "days_left": 17
  }
 }
