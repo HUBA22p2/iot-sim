@@ -1,11 +1,13 @@
 {
- "updated": "13.12 10:10",
+ "updated": "13.12 10:21",
  "week": "2026-W50",
  "people": [
   {
    "name": "Кирилл",
    "role": "сисадмин",
    "level": 2,
+   "uid": "937934590",
+   "kudos": 0,
    "points_week": 3.0,
    "points": 3.0,
    "done": 1,
@@ -48,6 +50,8 @@
    "name": "Никита",
    "role": "питонист",
    "level": 2,
+   "uid": "506645154",
+   "kudos": 0,
    "points_week": 1.0,
    "points": 1.0,
    "done": 1,
@@ -88,6 +92,8 @@
    "name": "лёха",
    "role": "девопс",
    "level": 2,
+   "uid": "810938106",
+   "kudos": 0,
    "points_week": 0.5,
    "points": 0.5,
    "done": 1,
