@@ -1,5 +1,5 @@
 {
- "updated": "14.12 17:42",
+ "updated": "14.12 17:49",
  "week": "2026-W51",
  "people": [
   {
@@ -11,7 +11,12 @@
    "points_week": 7.5,
    "points": 8.5,
    "done": 2,
-   "task": null,
+   "task": {
+    "title": "Гонки при списании остатков в DRF",
+    "text": "Подними Postgres из lab, сделай Django-проект с моделями Product(name, stock) и Order(product, qty) и DRF-эндпоинтом POST /api/orders/ {product_id, qty}. Сначала реализуй «наивное» списание (прочитал, проверил, сохранил) и воспроизведи баг скриптом на 20 параллельных запросов (ThreadPoolExecutor + requests) при stock=5. Затем исправь через transaction.atomic + select_for_update (или условный UPDATE с F()), добавь CheckConstraint(stock >= 0) и верни 409 с понятным сообщением, если товара не хватает.",
+    "deadline": "чт 17.12",
+    "overdue": false
+   },
    "debts": [],
    "streak": 8,
    "ach": [
