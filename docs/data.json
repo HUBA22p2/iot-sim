@@ -1,5 +1,5 @@
 {
- "updated": "14.12 17:08",
+ "updated": "14.12 17:25",
  "week": "2026-W51",
  "people": [
   {
@@ -50,7 +50,7 @@
     }
    ],
    "hours": 2,
-   "leave": true
+   "leave": false
   },
   {
    "name": "Кирилл",
@@ -96,7 +96,7 @@
     }
    ],
    "hours": null,
-   "leave": true
+   "leave": false
   },
   {
    "name": "Никита",
@@ -139,7 +139,7 @@
     }
    ],
    "hours": 5,
-   "leave": true
+   "leave": false
   }
  ],
  "project": {
