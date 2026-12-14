@@ -1,7 +1,50 @@
 {
- "updated": "14.12 08:24",
+ "updated": "14.12 08:34",
  "week": "2026-W51",
  "people": [
+  {
+   "name": "Никита",
+   "role": "питонист",
+   "level": 2,
+   "uid": "506645154",
+   "kudos": 1,
+   "points_week": 0.5,
+   "points": 1.5,
+   "done": 1,
+   "task": {
+    "title": "DRF: оптимизация N+1 и фильтры",
+    "text": "Сделай на Django REST Framework API книжного каталога: модели Author, Book, Review (рейтинг 1–5). Эндпоинт GET /api/books/ должен отдавать книгу с вложенным автором, количеством отзывов и средним рейтингом (аннотации Count/Avg в queryset, select_related для автора). Добавь django-filter (author, min_rating, год), OrderingFilter, SearchFilter по названию и PageNumberPagination с page_size=20. Напиши management-команду seed_books, которая создаёт 2000 книг и ~10000 отзывов, сначала реализуй «наивно» и зафиксируй число запросов, затем оптимизируй. Для БД используй Postgres из docker-compose ниже.",
+    "deadline": "чт 17.12",
+    "overdue": false
+   },
+   "debts": [],
+   "streak": 7,
+   "ach": [
+    "Первая таска",
+    "Серия 3 дня",
+    "Серия 7 дней"
+   ],
+   "goal": "Бэкенд на Python: Django REST, FastAPI, Docker",
+   "roadmap": 0,
+   "stage": "Django REST API",
+   "weak": "Django REST API; SQL",
+   "hist": [
+    {
+     "d": "08.12",
+     "title": "FastAPI с асинхронным CRUD",
+     "pts": 2.0,
+     "late": true
+    }
+   ],
+   "months": [
+    {
+     "m": "2026-12",
+     "p": 1.5
+    }
+   ],
+   "hours": 5,
+   "leave": true
+  },
   {
    "name": "лёха",
    "role": "девопс",
@@ -92,49 +135,6 @@
     }
    ],
    "hours": null,
-   "leave": true
-  },
-  {
-   "name": "Никита",
-   "role": "питонист",
-   "level": 2,
-   "uid": "506645154",
-   "kudos": 0,
-   "points_week": 0,
-   "points": 1.0,
-   "done": 1,
-   "task": {
-    "title": "DRF: оптимизация N+1 и фильтры",
-    "text": "Сделай на Django REST Framework API книжного каталога: модели Author, Book, Review (рейтинг 1–5). Эндпоинт GET /api/books/ должен отдавать книгу с вложенным автором, количеством отзывов и средним рейтингом (аннотации Count/Avg в queryset, select_related для автора). Добавь django-filter (author, min_rating, год), OrderingFilter, SearchFilter по названию и PageNumberPagination с page_size=20. Напиши management-команду seed_books, которая создаёт 2000 книг и ~10000 отзывов, сначала реализуй «наивно» и зафиксируй число запросов, затем оптимизируй. Для БД используй Postgres из docker-compose ниже.",
-    "deadline": "чт 17.12",
-    "overdue": false
-   },
-   "debts": [],
-   "streak": 7,
-   "ach": [
-    "Первая таска",
-    "Серия 3 дня",
-    "Серия 7 дней"
-   ],
-   "goal": "Бэкенд на Python: Django REST, FastAPI, Docker",
-   "roadmap": 0,
-   "stage": "Django REST API",
-   "weak": "Django REST API; SQL",
-   "hist": [
-    {
-     "d": "08.12",
-     "title": "FastAPI с асинхронным CRUD",
-     "pts": 2.0,
-     "late": true
-    }
-   ],
-   "months": [
-    {
-     "m": "2026-12",
-     "p": 1.0
-    }
-   ],
-   "hours": 5,
    "leave": true
   }
  ],
@@ -288,7 +288,7 @@
    },
    {
     "name": "Никита",
-    "points": 1.0
+    "points": 1.5
    }
   ],
   "prize": "последний проставляется чемпиону",
