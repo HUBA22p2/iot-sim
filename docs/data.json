@@ -1,7 +1,53 @@
 {
- "updated": "14.12 13:52",
+ "updated": "14.12 15:08",
  "week": "2026-W51",
  "people": [
+  {
+   "name": "Кирилл",
+   "role": "сисадмин",
+   "level": 3,
+   "uid": "937934590",
+   "kudos": 0,
+   "points_week": 5.0,
+   "points": 8.0,
+   "done": 2,
+   "task": null,
+   "debts": [
+    "проставляется пивом всем троим"
+   ],
+   "streak": 6,
+   "ach": [
+    "Первая таска",
+    "Серия 3 дня",
+    "Уровень 3"
+   ],
+   "goal": "Strong System Administrator",
+   "roadmap": 6,
+   "stage": "Linux core",
+   "weak": "SQL: NOT IN и NULL; SQL; Python",
+   "hist": [
+    {
+     "d": "14.12",
+     "title": "Настройка DNS‑forwarder в Docker",
+     "pts": 3.0,
+     "late": false
+    },
+    {
+     "d": "10.12",
+     "title": "Настройка DHCP‑relay на MikroTik",
+     "pts": 2,
+     "late": true
+    }
+   ],
+   "months": [
+    {
+     "m": "2026-12",
+     "p": 8.0
+    }
+   ],
+   "hours": null,
+   "leave": true
+  },
   {
    "name": "Никита",
    "role": "питонист",
@@ -91,50 +137,6 @@
     }
    ],
    "hours": 2,
-   "leave": true
-  },
-  {
-   "name": "Кирилл",
-   "role": "сисадмин",
-   "level": 2,
-   "uid": "937934590",
-   "kudos": 0,
-   "points_week": 0,
-   "points": 3.0,
-   "done": 1,
-   "task": {
-    "title": "Настройка DNS‑forwarder в Docker",
-    "text": "Разверни контейнер с Bind9, сконфигурируй его как DNS‑forwarder к публичным DNS‑серверам. Настрой локальный клиент (Linux) использовать этот сервер. Проверь резолвинг внутренних и внешних доменов.",
-    "deadline": "пт 18.12",
-    "overdue": false
-   },
-   "debts": [
-    "проставляется пивом всем троим"
-   ],
-   "streak": 6,
-   "ach": [
-    "Первая таска",
-    "Серия 3 дня"
-   ],
-   "goal": "Strong System Administrator",
-   "roadmap": 0,
-   "stage": "Linux core",
-   "weak": "SQL: NOT IN и NULL; SQL; Python",
-   "hist": [
-    {
-     "d": "10.12",
-     "title": "Настройка DHCP‑relay на MikroTik",
-     "pts": 2,
-     "late": true
-    }
-   ],
-   "months": [
-    {
-     "m": "2026-12",
-     "p": 3.0
-    }
-   ],
-   "hours": null,
    "leave": true
   }
  ],
@@ -280,7 +282,7 @@
   "rows": [
    {
     "name": "Кирилл",
-    "points": 3.0
+    "points": 8.0
    },
    {
     "name": "Никита",
