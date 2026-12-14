@@ -1,7 +1,52 @@
 {
- "updated": "14.12 17:25",
+ "updated": "14.12 17:42",
  "week": "2026-W51",
  "people": [
+  {
+   "name": "Никита",
+   "role": "питонист",
+   "level": 3,
+   "uid": "506645154",
+   "kudos": 1,
+   "points_week": 7.5,
+   "points": 8.5,
+   "done": 2,
+   "task": null,
+   "debts": [],
+   "streak": 8,
+   "ach": [
+    "Первая таска",
+    "Серия 3 дня",
+    "Серия 7 дней",
+    "Уровень 3"
+   ],
+   "goal": "Бэкенд на Python: Django REST, FastAPI, Docker",
+   "roadmap": 10,
+   "stage": "Django REST API",
+   "weak": "Django REST API; SQL",
+   "hist": [
+    {
+     "d": "14.12",
+     "title": "DRF: оптимизация N+1 и фильтры",
+     "pts": 3.0,
+     "late": false
+    },
+    {
+     "d": "08.12",
+     "title": "FastAPI с асинхронным CRUD",
+     "pts": 2.0,
+     "late": true
+    }
+   ],
+   "months": [
+    {
+     "m": "2026-12",
+     "p": 8.5
+    }
+   ],
+   "hours": 5,
+   "leave": false
+  },
   {
    "name": "лёха",
    "role": "девопс",
@@ -96,49 +141,6 @@
     }
    ],
    "hours": null,
-   "leave": false
-  },
-  {
-   "name": "Никита",
-   "role": "питонист",
-   "level": 2,
-   "uid": "506645154",
-   "kudos": 1,
-   "points_week": 1.5,
-   "points": 2.5,
-   "done": 1,
-   "task": {
-    "title": "DRF: оптимизация N+1 и фильтры",
-    "text": "Сделай на Django REST Framework API книжного каталога: модели Author, Book, Review (рейтинг 1–5). Эндпоинт GET /api/books/ должен отдавать книгу с вложенным автором, количеством отзывов и средним рейтингом (аннотации Count/Avg в queryset, select_related для автора). Добавь django-filter (author, min_rating, год), OrderingFilter, SearchFilter по названию и PageNumberPagination с page_size=20. Напиши management-команду seed_books, которая создаёт 2000 книг и ~10000 отзывов, сначала реализуй «наивно» и зафиксируй число запросов, затем оптимизируй. Для БД используй Postgres из docker-compose ниже.",
-    "deadline": "чт 17.12",
-    "overdue": false
-   },
-   "debts": [],
-   "streak": 8,
-   "ach": [
-    "Первая таска",
-    "Серия 3 дня",
-    "Серия 7 дней"
-   ],
-   "goal": "Бэкенд на Python: Django REST, FastAPI, Docker",
-   "roadmap": 0,
-   "stage": "Django REST API",
-   "weak": "Django REST API; SQL",
-   "hist": [
-    {
-     "d": "08.12",
-     "title": "FastAPI с асинхронным CRUD",
-     "pts": 2.0,
-     "late": true
-    }
-   ],
-   "months": [
-    {
-     "m": "2026-12",
-     "p": 2.5
-    }
-   ],
-   "hours": 5,
    "leave": false
   }
  ],
@@ -283,16 +285,16 @@
   "month": "2026-12",
   "rows": [
    {
+    "name": "Никита",
+    "points": 8.5
+   },
+   {
     "name": "Кирилл",
     "points": 8.0
    },
    {
     "name": "лёха",
     "points": 7.5
-   },
-   {
-    "name": "Никита",
-    "points": 2.5
    }
   ],
   "prize": "последний проставляется чемпиону",
