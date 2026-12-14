@@ -1,5 +1,5 @@
 {
- "updated": "14.12 17:49",
+ "updated": "14.12 17:59",
  "week": "2026-W51",
  "people": [
   {
@@ -28,7 +28,7 @@
    "goal": "Бэкенд на Python: Django REST, FastAPI, Docker",
    "roadmap": 10,
    "stage": "Django REST API",
-   "weak": "Django REST API; SQL",
+   "weak": "Django REST API; DRF: оптимизация N+1 и фильтры; SQL",
    "hist": [
     {
      "d": "14.12",
