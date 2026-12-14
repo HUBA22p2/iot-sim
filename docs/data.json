@@ -1,5 +1,5 @@
 {
- "updated": "14.12 00:00",
+ "updated": "14.12 08:24",
  "week": "2026-W51",
  "people": [
   {
@@ -106,7 +106,7 @@
    "task": {
     "title": "DRF: оптимизация N+1 и фильтры",
     "text": "Сделай на Django REST Framework API книжного каталога: модели Author, Book, Review (рейтинг 1–5). Эндпоинт GET /api/books/ должен отдавать книгу с вложенным автором, количеством отзывов и средним рейтингом (аннотации Count/Avg в queryset, select_related для автора). Добавь django-filter (author, min_rating, год), OrderingFilter, SearchFilter по названию и PageNumberPagination с page_size=20. Напиши management-команду seed_books, которая создаёт 2000 книг и ~10000 отзывов, сначала реализуй «наивно» и зафиксируй число запросов, затем оптимизируй. Для БД используй Postgres из docker-compose ниже.",
-    "deadline": "пн 14.12",
+    "deadline": "чт 17.12",
     "overdue": false
    },
    "debts": [],
@@ -135,7 +135,7 @@
     }
    ],
    "hours": 5,
-   "leave": false
+   "leave": true
   }
  ],
  "project": {
