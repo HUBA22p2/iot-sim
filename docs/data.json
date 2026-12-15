@@ -1,5 +1,5 @@
 {
- "updated": "15.12 20:59",
+ "updated": "15.12 21:09",
  "week": "2026-W51",
  "people": [
   {
@@ -75,7 +75,7 @@
    "goal": "Strong System Administrator",
    "roadmap": 6,
    "stage": "Linux core",
-   "weak": "SQL: NOT IN и NULL; SQL; Python",
+   "weak": "Кирилл, почему запрос `SELECT * FROM users WHERE id NOT IN (SELECT…; SQL: NOT IN и NULL; SQL; Python",
    "hist": [
     {
      "d": "14.12",
