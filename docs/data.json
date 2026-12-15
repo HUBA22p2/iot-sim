@@ -1,5 +1,5 @@
 {
- "updated": "15.12 13:02",
+ "updated": "15.12 13:28",
  "week": "2026-W51",
  "people": [
   {
@@ -8,8 +8,8 @@
    "level": 3,
    "uid": "506645154",
    "kudos": 1,
-   "points_week": 7.5,
-   "points": 8.5,
+   "points_week": 5.5,
+   "points": 6.5,
    "done": 2,
    "task": {
     "title": "Гонки при списании остатков в DRF",
@@ -46,65 +46,10 @@
    "months": [
     {
      "m": "2026-12",
-     "p": 8.5
+     "p": 6.5
     }
    ],
    "hours": 5,
-   "leave": false
-  },
-  {
-   "name": "лёха",
-   "role": "девопс",
-   "level": 3,
-   "uid": "810938106",
-   "kudos": 0,
-   "points_week": 6.0,
-   "points": 7.5,
-   "done": 2,
-   "task": {
-    "title": "Ищем сломанный коммит через bisect",
-    "text": "Запустите setup.sh — он создаст репозиторий garland с 20 коммитами, где в HEAD тест ./test.sh падает. Найдите первый плохой коммит через git bisect run ./test.sh, сохраните вывод в bisect.log (git bisect log). Затем выйдите из bisect и отмените найденный коммит через git revert.",
-    "deadline": "сб 19.12",
-    "overdue": false
-   },
-   "debts": [
-    "проставляется пивом всем троим",
-    "проставляется пивом всем троим"
-   ],
-   "streak": 9,
-   "ach": [
-    "Серия 3 дня",
-    "Первая таска",
-    "Отдал долг",
-    "Серия 7 дней",
-    "Победа в дуэли",
-    "Уровень 3"
-   ],
-   "goal": "DevOps-инженер, работа на рынке США",
-   "roadmap": 5,
-   "stage": "Фундамент",
-   "weak": "Фаервол iptables и hardening SSH",
-   "hist": [
-    {
-     "d": "14.12",
-     "title": "Фаервол iptables и hardening SSH",
-     "pts": 3.0,
-     "late": false
-    },
-    {
-     "d": "11.12",
-     "title": "Настройка LVM и резервного снапшота",
-     "pts": 2,
-     "late": true
-    }
-   ],
-   "months": [
-    {
-     "m": "2026-12",
-     "p": 7.5
-    }
-   ],
-   "hours": 2,
    "leave": false
   },
   {
@@ -152,6 +97,61 @@
     }
    ],
    "hours": null,
+   "leave": false
+  },
+  {
+   "name": "лёха",
+   "role": "девопс",
+   "level": 3,
+   "uid": "810938106",
+   "kudos": 0,
+   "points_week": 4.0,
+   "points": 5.5,
+   "done": 2,
+   "task": {
+    "title": "Ищем сломанный коммит через bisect",
+    "text": "Запустите setup.sh — он создаст репозиторий garland с 20 коммитами, где в HEAD тест ./test.sh падает. Найдите первый плохой коммит через git bisect run ./test.sh, сохраните вывод в bisect.log (git bisect log). Затем выйдите из bisect и отмените найденный коммит через git revert.",
+    "deadline": "сб 19.12",
+    "overdue": false
+   },
+   "debts": [
+    "проставляется пивом всем троим",
+    "проставляется пивом всем троим"
+   ],
+   "streak": 9,
+   "ach": [
+    "Серия 3 дня",
+    "Первая таска",
+    "Отдал долг",
+    "Серия 7 дней",
+    "Победа в дуэли",
+    "Уровень 3"
+   ],
+   "goal": "DevOps-инженер, работа на рынке США",
+   "roadmap": 5,
+   "stage": "Фундамент",
+   "weak": "Фаервол iptables и hardening SSH",
+   "hist": [
+    {
+     "d": "14.12",
+     "title": "Фаервол iptables и hardening SSH",
+     "pts": 3.0,
+     "late": false
+    },
+    {
+     "d": "11.12",
+     "title": "Настройка LVM и резервного снапшота",
+     "pts": 2,
+     "late": true
+    }
+   ],
+   "months": [
+    {
+     "m": "2026-12",
+     "p": 5.5
+    }
+   ],
+   "hours": 2,
    "leave": false
   }
  ],
@@ -300,16 +300,16 @@
   "month": "2026-12",
   "rows": [
    {
-    "name": "Никита",
-    "points": 8.5
-   },
-   {
     "name": "Кирилл",
     "points": 8.5
    },
    {
+    "name": "Никита",
+    "points": 6.5
+   },
+   {
     "name": "лёха",
-    "points": 7.5
+    "points": 5.5
    }
   ],
   "prize": "последний проставляется чемпиону",
