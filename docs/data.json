@@ -1,5 +1,5 @@
 {
- "updated": "15.12 00:00",
+ "updated": "15.12 10:01",
  "week": "2026-W51",
  "people": [
   {
@@ -18,7 +18,7 @@
     "overdue": false
    },
    "debts": [],
-   "streak": 8,
+   "streak": 9,
    "ach": [
     "Первая таска",
     "Серия 3 дня",
@@ -61,7 +61,12 @@
    "points_week": 6.0,
    "points": 7.5,
    "done": 2,
-   "task": null,
+   "task": {
+    "title": "Ищем сломанный коммит через bisect",
+    "text": "Запустите setup.sh — он создаст репозиторий garland с 20 коммитами, где в HEAD тест ./test.sh падает. Найдите первый плохой коммит через git bisect run ./test.sh, сохраните вывод в bisect.log (git bisect log). Затем выйдите из bisect и отмените найденный коммит через git revert.",
+    "deadline": "сб 19.12",
+    "overdue": false
+   },
    "debts": [
     "проставляется пивом всем троим",
     "проставляется пивом всем троим"
@@ -115,11 +120,12 @@
    "debts": [
     "проставляется пивом всем троим"
    ],
-   "streak": 6,
+   "streak": 7,
    "ach": [
     "Первая таска",
     "Серия 3 дня",
-    "Уровень 3"
+    "Уровень 3",
+    "Серия 7 дней"
    ],
    "goal": "Strong System Administrator",
    "roadmap": 6,
