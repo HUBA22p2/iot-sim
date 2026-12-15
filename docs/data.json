@@ -1,5 +1,5 @@
 {
- "updated": "15.12 21:19",
+ "updated": "15.12 21:29",
  "week": "2026-W51",
  "people": [
   {
@@ -130,7 +130,7 @@
    "goal": "DevOps-инженер, работа на рынке США",
    "roadmap": 5,
    "stage": "Фундамент",
-   "weak": "Фаервол iptables и hardening SSH",
+   "weak": "Linux; Фаервол iptables и hardening SSH",
    "hist": [
     {
      "d": "14.12",
