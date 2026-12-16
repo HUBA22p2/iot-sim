@@ -1,5 +1,5 @@
 {
- "updated": "16.12 15:01",
+ "updated": "16.12 20:06",
  "week": "2026-W51",
  "people": [
   {
@@ -72,7 +72,7 @@
     "overdue": false
    },
    "debts": [],
-   "streak": 9,
+   "streak": 10,
    "ach": [
     "Первая таска",
     "Серия 3 дня",
@@ -137,7 +137,7 @@
    "goal": "DevOps-инженер, работа на рынке США",
    "roadmap": 5,
    "stage": "Фундамент",
-   "weak": "Linux; Фаервол iptables и hardening SSH",
+   "weak": "Linux; Какой командой посмотреть, сколько места занято и свободно на…; Фаервол iptables и hardening SSH",
    "hist": [
     {
      "d": "14.12",
