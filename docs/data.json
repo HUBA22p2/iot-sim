@@ -1,7 +1,61 @@
 {
- "updated": "16.12 13:01",
+ "updated": "16.12 14:40",
  "week": "2026-W51",
  "people": [
+  {
+   "name": "Кирилл",
+   "role": "сисадмин",
+   "level": 3,
+   "uid": "937934590",
+   "kudos": 0,
+   "points_week": 10.5,
+   "points": 13.5,
+   "done": 3,
+   "task": null,
+   "debts": [
+    "проставляется пивом всем троим"
+   ],
+   "streak": 8,
+   "ach": [
+    "Первая таска",
+    "Серия 3 дня",
+    "Уровень 3",
+    "Серия 7 дней",
+    "Новый этап роадмапа"
+   ],
+   "goal": "Strong System Administrator",
+   "roadmap": 12,
+   "stage": "Скрипты и Git",
+   "weak": "Кирилл, почему запрос `SELECT * FROM users WHERE id NOT IN (SELECT…; SQL: NOT IN и NULL; SQL; Python",
+   "hist": [
+    {
+     "d": "16.12",
+     "title": "Новогодний аудит учёток на сервере",
+     "pts": 3.0,
+     "late": false
+    },
+    {
+     "d": "14.12",
+     "title": "Настройка DNS‑forwarder в Docker",
+     "pts": 3.0,
+     "late": false
+    },
+    {
+     "d": "10.12",
+     "title": "Настройка DHCP‑relay на MikroTik",
+     "pts": 2,
+     "late": true
+    }
+   ],
+   "months": [
+    {
+     "m": "2026-12",
+     "p": 13.5
+    }
+   ],
+   "hours": null,
+   "leave": false
+  },
   {
    "name": "Никита",
    "role": "питонист",
@@ -50,58 +104,6 @@
     }
    ],
    "hours": 5,
-   "leave": false
-  },
-  {
-   "name": "Кирилл",
-   "role": "сисадмин",
-   "level": 3,
-   "uid": "937934590",
-   "kudos": 0,
-   "points_week": 5.5,
-   "points": 8.5,
-   "done": 2,
-   "task": {
-    "title": "Новогодний аудит учёток на сервере",
-    "text": "Подними лабораторный контейнер (файл ниже) и напиши на Python небольшой скрипт: прочитай из /etc/passwd обычных пользователей (UID ≥ 1000, shell не nologin/false), загрузи их во временную таблицу SQLite и сравни с таблицей allowed_logins из /data/hr.db. Сначала выполни «наивный» запрос с NOT IN и покажи, что он возвращает 0 строк, затем исправь его (NOT EXISTS или фильтр IS NOT NULL). Для найденных лишних учёток выполни блокировку (passwd -l, shell nologin, chage -E 0) и сгенерируй строку `AllowUsers ...` только из реальных логинов, без NULL.",
-    "deadline": "сб 19.12",
-    "overdue": false
-   },
-   "debts": [
-    "проставляется пивом всем троим"
-   ],
-   "streak": 8,
-   "ach": [
-    "Первая таска",
-    "Серия 3 дня",
-    "Уровень 3",
-    "Серия 7 дней"
-   ],
-   "goal": "Strong System Administrator",
-   "roadmap": 6,
-   "stage": "Linux core",
-   "weak": "Кирилл, почему запрос `SELECT * FROM users WHERE id NOT IN (SELECT…; SQL: NOT IN и NULL; SQL; Python",
-   "hist": [
-    {
-     "d": "14.12",
-     "title": "Настройка DNS‑forwarder в Docker",
-     "pts": 3.0,
-     "late": false
-    },
-    {
-     "d": "10.12",
-     "title": "Настройка DHCP‑relay на MikroTik",
-     "pts": 2,
-     "late": true
-    }
-   ],
-   "months": [
-    {
-     "m": "2026-12",
-     "p": 8.5
-    }
-   ],
-   "hours": null,
    "leave": false
   },
   {
@@ -310,7 +312,7 @@
   "rows": [
    {
     "name": "Кирилл",
-    "points": 8.5
+    "points": 13.5
    },
    {
     "name": "Никита",
