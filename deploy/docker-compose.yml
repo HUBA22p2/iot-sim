@@ -27,6 +27,12 @@ services:
       - influxdb_config:/etc/influxdb2
     networks:
       - iot-net
+    healtcheck:
+      test: ["CMD", "influx", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
   grafana:
     image: grafana/grafana:13.3.3
     depends_on: [influxdb]
