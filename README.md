@@ -24,9 +24,10 @@ HEAD
 ### How to add password file to mosquitto
 1. Create file for passwords
 mosquitto_passwd -c mosquitto/config/passwd iot_user
-2. Dont push file in git
+2. Don't push file in git
 git check-ignore -v mosquitto/config/passwd .env
 3. Change config. Change parameter "allow_anonymous" to false
+4. Create file mosquitto/config/passwd and set strong password into this file(min 8 characters)
 4. Add parametr password_file /mosquitto/config/passwd
 5. Restart and check
 docker compose up -d --force-recreate mosquitto
