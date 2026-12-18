@@ -28,7 +28,6 @@ mosquitto_passwd -c mosquitto/config/passwd iot_user
 git check-ignore -v mosquitto/config/passwd .env
 3. Change config. Change parameter "allow_anonymous" to false
 4. Create file mosquitto/config/passwd and set strong password into this file(min 8 characters)
-4. Add parametr password_file /mosquitto/config/passwd
 5. Restart and check
 docker compose up -d --force-recreate mosquitto
 docker compose logs mosquitto
