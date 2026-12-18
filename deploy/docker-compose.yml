@@ -37,8 +37,8 @@ services:
     image: grafana/grafana:13.3.3
     depends_on: [influxdb]
     environment:
-      GRAFANA_USER: ${GRAFANA_USER}
-      GRAFANA_PASSWD: ${GRAFANA_PASSWD}
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_USER}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWD}
     ports:
       - "127.0.0.1:3000:3000"
     restart: unless-stopped
