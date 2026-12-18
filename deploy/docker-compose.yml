@@ -27,7 +27,7 @@ services:
       - influxdb_config:/etc/influxdb2
     networks:
       - iot-net
-    healtcheck:
+    healthcheck:
       test: ["CMD", "influx", "ping"]
       interval: 10s
       timeout: 5s
