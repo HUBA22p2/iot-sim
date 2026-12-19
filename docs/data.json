@@ -1,5 +1,5 @@
 {
- "updated": "19.12 00:00",
+ "updated": "19.12 11:57",
  "week": "2026-W51",
  "people": [
   {
@@ -181,7 +181,7 @@
     "state": "open",
     "deadline": "сб 19.12",
     "waits": "",
-    "overdue": false
+    "overdue": true
    },
    {
     "n": 2,
