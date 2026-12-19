@@ -1,14 +1,14 @@
-name: Баг
-description: Что-то сломалось
+name: Bug
+description: Something is broken
 labels: [bug]
 body:
   - type: textarea
-    attributes: {label: Что случилось, description: Коротко и по делу}
+    attributes: {label: What happened, description: Short and to the point}
     validations: {required: true}
   - type: textarea
-    attributes: {label: Как повторить, placeholder: "1. docker compose up -d\n2. ...\n3. ошибка"}
+    attributes: {label: Steps to reproduce, placeholder: "1. docker compose up -d\n2. ...\n3. error"}
     validations: {required: true}
   - type: textarea
-    attributes: {label: Что ожидалось}
+    attributes: {label: Expected behavior}
   - type: textarea
-    attributes: {label: Логи / скрин, render: shell}
+    attributes: {label: Logs / screenshot, render: shell}
