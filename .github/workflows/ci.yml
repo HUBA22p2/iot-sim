@@ -8,6 +8,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: English only (new lines and commit messages)
+        if: github.event_name == 'pull_request'
+        run: |
+          base="origin/${{ github.base_ref }}"
+          bad=$(git diff "$base"...HEAD -U0 -- . ':!kb/' | grep '^+' | grep -v '^+++' | LC_ALL=C.UTF-8 grep -P '\p{Cyrillic}' || true)
+          msgs=$(git log --format=%B "$base"..HEAD | LC_ALL=C.UTF-8 grep -P '\p{Cyrillic}' || true)
+          if [ -n "$bad$msgs" ]; then
+            echo "The project is English-only (code, comments, docs, commits). Found Cyrillic:"
+            printf '%s\n' "$bad" "$msgs" | head -20
+            exit 1
+          fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -16,13 +29,13 @@ jobs:
           pip install ruff pytest
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
       - name: Lint (ruff)
-        run: ruff check . --output-format=github || (echo "ruff нашёл проблемы" && exit 1)
+        run: ruff check . --output-format=github
       - name: Tests (pytest)
         run: |
-          if ls tests/ test_*.py */test_*.py >/dev/null 2>&1; then pytest -q; else echo "тестов пока нет"; fi
+          if ls tests/ test_*.py */test_*.py >/dev/null 2>&1; then pytest -q; else echo "no tests yet"; fi
       - name: Shell scripts
         run: |
           files=$(git ls-files '*.sh'); if [ -n "$files" ]; then sudo apt-get -qq install -y shellcheck && shellcheck $files; fi
       - name: Docker build
         run: |
-          if [ -f Dockerfile ]; then docker build -t ci-check .; else echo "Dockerfile нет"; fi
+          if [ -f Dockerfile ]; then docker build -t ci-check .; else echo "no Dockerfile"; fi
