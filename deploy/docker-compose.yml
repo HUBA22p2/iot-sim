@@ -13,7 +13,7 @@ services:
   influxdb:
     image: influxdb:2.10.3
     environment:
-      DOCKER_INFLUXDB_INIT_MODE: ${INFLUXDB_INIT_MODE:?set in .env}
+      DOCKER_INFLUXDB_INIT_MODE: setup
       DOCKER_INFLUXDB_INIT_USERNAME: ${INFLUXDB_INIT_USR:?set in .env}
       DOCKER_INFLUXDB_INIT_PASSWORD: ${INFLUXDB_INIT_PASSWD:?set in .env}
       DOCKER_INFLUXDB_INIT_ORG: ${INFLUXDB_INIT_ORG:?set in .env}
