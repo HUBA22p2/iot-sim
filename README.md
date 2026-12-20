@@ -30,7 +30,7 @@ A platform for simulating a fleet of virtual sensors, collecting telemetry, and 
 1. `cd ./deploy`
 2. Copy `.env.example` to `.env` and set passwords.
 3. Start the stack: `docker compose up -d`.
-4. Run the generator: `python emulator/main.py --devices 5`.
+4. Run the generator: `python ../emulator/main.py --devices 5`.
 5. Open Grafana at `http://localhost:3000` (username/password from `.env`).
 
 ### How to Add a Password File to Mosquitto
