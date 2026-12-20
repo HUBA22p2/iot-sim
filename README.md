@@ -28,7 +28,7 @@ A platform for simulating a fleet of virtual sensors, collecting telemetry, and 
 
 ### Quick Start
 1. `cd ./deploy`
-2. Copy `.env.example` to `.env` and set passwords.
+2. Copy `.env.example` to `.env`, set passwords and generate INFLUXDB_INIT_TOKEN (openssl rand -hex 32).
 3. Start the stack: `docker compose up -d`.
 4. Run the generator: `python ../emulator/main.py --devices 5`.
 5. Open Grafana at `http://localhost:3000` (username/password from `.env`).
