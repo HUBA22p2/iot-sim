@@ -1,20 +1,20 @@
-# IoT-Sim — Эмулятор сети IoT-устройств
+# IoT-Sim — IoT Device Network Emulator
 
-Платформа для симуляции парка виртуальных датчиков, сбора телеметрии и мониторинга без использования реального оборудования.
+A platform for simulating a fleet of virtual sensors, collecting telemetry, and monitoring without using real hardware.
 
-### Стек технологий
-- **Эмулятор:** Python 3.11, paho-mqtt, asyncio
-- **Инфраструктура:** Docker, Docker Compose, Eclipse Mosquitto, InfluxDB 2.x, Grafana
+### Technology Stack
+- **Emulator:** Python 3.11, paho-mqtt, asyncio
+- **Infrastructure:** Docker, Docker Compose, Eclipse Mosquitto, InfluxDB 2.x, Grafana
 - **CI/CD & Ops:** GitHub Actions, Bash, Docker Hub
 
-### Структура репозитория
-- `/emulator` — код генератора датчиков на Python и Dockerfile
-- `/deploy` — конфигурации docker-compose, Telegraf/Mosquitto configs
-- `/grafana` — провижининг дашбордов и алертов
-- `/scripts` — утилиты для бэкапа и сетевой настройки
+### Repository Structure
+- `/emulator` — Python sensor generator code and Dockerfile
+- `/deploy` — docker-compose, Telegraf/Mosquitto configs
+- `/grafana` — dashboard and alert provisioning
+- `/scripts` — utilities for backup and network configuration
 
-### Быстрый старт
-1. Скопируйте `.env.example` в `.env` и задайте пароли.
-2. Запустите стек: `docker compose up -d`.
-3. Запустите генератор: `python emulator/main.py --devices 5`.
-4. Откройте Grafana на `http://localhost:3000` (логин/пароль из `.env`).
+### Quick Start
+1. Copy `.env.example` to `.env` and set the passwords.
+2. Start the stack: `docker compose up -d`.
+3. Start the generator: `python emulator/main.py --devices 5`.
+4. Open Grafana at `http://localhost:3000` (login/password from `.env`).
