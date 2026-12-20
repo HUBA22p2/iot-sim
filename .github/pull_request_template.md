@@ -1,18 +1,18 @@
 # Pull Request
 
-**Что сделано**
-- Кратко опиши изменения.
+**What was done**
+- Briefly describe the changes.
 
 **Closes #**
-- Укажи номер задачи/issue, например `Closes #5`.
+- Specify the task/issue number, for example `Closes #5`.
 
-**Как проверить**
-- Шаги для локального теста (например, `docker compose up -d`, `python emulator/main.py --devices 3`).
-- Ожидаемый результат.
+**How to verify**
+- Steps for local testing (for example, `docker compose up -d`, `python emulator/main.py --devices 3`).
+- Expected result.
 
-**Чеклист**
-- [ ] Тесты прошли (если есть).
-- [ ] CI‑pipeline зелёный.
-- [ ] Нет утечек секретов.
-- [ ] Обновлена документация (README/INFRA/CONTRIBUTING).
-- [ ] Линтеры/форматтеры прошли.
+**Checklist**
+- [ ] Tests passed (if any).
+- [ ] CI pipeline is green.
+- [ ] No secret leaks.
+- [ ] Documentation updated (README/INFRA/CONTRIBUTING).
+- [ ] Linters/formatters passed.
