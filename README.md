@@ -34,13 +34,13 @@ A platform for simulating a fleet of virtual sensors, collecting telemetry, and 
 5. Open Grafana at `http://localhost:3000` (username/password from `.env`).
 
 ### How to Add a Password File to Mosquitto
-### Do it from /deploy  
+Run all commands from /deploy  
 1. Create the password file:
    `docker run --rm -it -v "$(pwd)/mosquitto/config:/mosquitto/config" eclipse-mosquitto:2.0.23 mosquitto_passwd -c /mosquitto/config/passwd iot_user`
 2. Make sure the file is not committed to Git:
    `git check-ignore -v mosquitto/config/passwd .env`
 3. Update the config: 
-    1) uncomment `password_file /mosquitto/config/passwd`
-    2) set `allow_anonymous` to `false`
+  1) uncomment `password_file /mosquitto/config/passwd`
+  2) set `allow_anonymous` to `false`
 4. Restart service using the `docker compose restart mosquitto`
 5. Verify with mosquitto_pub -u iot_user -P ...  and an anonymous attempt that should fail
