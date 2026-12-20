@@ -38,6 +38,8 @@ A platform for simulating a fleet of virtual sensors, collecting telemetry, and 
    `docker run --rm -v "$(pwd)/mosquitto/config:/mosquitto/config" eclipse-mosquitto:2.0.23 mosquitto_passwd -c /mosquitto/config/passwd iot_user`
 2. Make sure the file is not committed to Git:
    `git check-ignore -v mosquitto/config/passwd .env`
-3. Update the config: set `allow_anonymous` to `false`.
+3. Update the config: 
+    1) set `allow_anonymous` to `false`.
+    2) uncomment `password_file /mosquitto/config/passwd`
 4. Create `mosquitto/config/passwd` and set a strong password (minimum 8 characters).
 5. Restart the service and verify.
