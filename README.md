@@ -40,7 +40,7 @@ A platform for simulating a fleet of virtual sensors, collecting telemetry, and 
 2. Make sure the file is not committed to Git:
    `git check-ignore -v mosquitto/config/passwd .env`
 3. Update the config: 
-    1) set `allow_anonymous` to `false`.
-    2) uncomment `password_file /mosquitto/config/passwd`
-4. Create `mosquitto/config/passwd` and set a strong password (minimum 8 characters).
-5. Restart the service and verify.
+    1) uncomment `password_file /mosquitto/config/passwd`
+    2) set `allow_anonymous` to `false`
+4. Restart service using the `docker compose restart mosquitto`
+5. Verify with mosquitto_pub -u iot_user -P ...  and an anonymous attempt that should fail
