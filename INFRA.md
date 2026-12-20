@@ -1,37 +1,36 @@
-INFRA.md:
-1. **Требования**: Docker Engine ≥20.10, Docker Compose ≥2.0.
-2. **Клонирование**:
+1. **Requirements**: Docker Engine ≥20.10, Docker Compose ≥2.0.
+2. **Cloning**:
    bash
    git clone https://github.com/yourorg/iot-sim.git
    cd iot-sim
    
-3. **Настройка окружения**:
+3. **Environment setup**:
    bash
-   cp .env.example .env   # задать пароли и токены
+   cp .env.example .env   # set passwords and tokens
    
-4. **Запуск стека**:
+4. **Starting the stack**:
    bash
    docker compose up -d
    
    - Mosquitto: `1883` (MQTT), `9001` (WebSocket)
    - InfluxDB: `8086`
    - Grafana: `3000`
-   - Telegraf: `8125` (statsd) и подключение к MQTT
-5. **Проверка**:
-   - `docker compose ps` – все сервисы `Up`.
-   - Логи: `docker compose logs -f <service>`.
-   - Открыть Grafana `http://localhost:3000` и убедиться в наличии datasource InfluxDB.
-6. **Остановка и очистка**:
+   - Telegraf: `8125` (statsd) and a connection to MQTT
+5. **Verification**:
+   - `docker compose ps` – all services are `Up`.
+   - Logs: `docker compose logs -f <service>`.
+   - Open Grafana at `http://localhost:3000` and make sure the InfluxDB datasource is present.
+6. **Stopping and cleanup**:
    bash
    docker compose down --volumes --remove-orphans
    
-7. **Структура папок**:
-   - `/emulator` – код генератора, Dockerfile (ответственный: Никита).
-   - `/deploy` – `docker-compose.yml`, конфиги Mosquitto, Telegraf (ответственный: лёха).
-   - `/grafana` – provisioning dashboards и alerts (ответственный: Кирилл).
-   - `/scripts` – backup, network utils (ответственный: Кирилл).
-8. **Правила инфраструктуры**:
-   - Всё разворачивается через `docker-compose`.
-   - Версии образов фиксировать (например `eclipse-mosquitto:2.0.15`).
-   - Конфиги находятся в репозитории, данные – в именованных томах (`mosquitto_data`, `influxdb_data`, `grafana_data`).
-   - Никаких ручных правок на хосте после `docker compose up`.
+7. **Folder structure**:
+   - `/emulator` – generator code, Dockerfile (owner: Nikita).
+   - `/deploy` – `docker-compose.yml`, Mosquitto and Telegraf configs (owner: Lyokha).
+   - `/grafana` – provisioning of dashboards and alerts (owner: Kirill).
+   - `/scripts` – backup, network utils (owner: Kirill).
+8. **Infrastructure rules**:
+   - Everything is deployed via `docker-compose`.
+   - Pin image versions (e.g. `eclipse-mosquitto:2.0.15`).
+   - Configs live in the repository, data lives in named volumes (`mosquitto_data`, `influxdb_data`, `grafana_data`).
+   - No manual changes on the host after `docker compose up`.
