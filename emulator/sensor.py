@@ -2,8 +2,8 @@ import random
 from datetime import UTC, datetime
 
 
-def generate_value(low, high):
-    return round(random.randint(low, high))
+def generate_value(low, high) -> float:
+    return round(random.uniform(low, high), 1)
 
 
 def generate_telemetry(device_id) -> dict:
