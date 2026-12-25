@@ -1,2 +1,4 @@
 user iot_user
 topic write sensors/#
+topic write devices/+/telemetry
+

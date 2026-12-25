@@ -31,3 +31,7 @@ Run all commands from /deploy
   2) set `allow_anonymous` to `false`
 4. Restart service using the `docker compose restart mosquitto`
 5. Verify with mosquitto_pub -u iot_user -P ...  and an anonymous attempt that should fail
+6. `cp ../emulator/.env.example ../emulator/.env` and set `MQTT_USER` and `MQTT_PASSWORD` to match the Mosquitto `passwd` file
+7. 7. Create a virtual environment (Python 3.11+): `python3 -m venv ../emulator/.venv && source ../emulator/.venv/bin/activate
+8. `pip install -r ../emulator/requirements.txt`
+9. `python ../emulator/main.py --devices 5`
