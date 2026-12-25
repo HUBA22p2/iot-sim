@@ -6,7 +6,6 @@ import time
 
 import paho.mqtt.client as mqtt
 from dotenv import load_dotenv
-
 from sensor import generate_telemetry
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
